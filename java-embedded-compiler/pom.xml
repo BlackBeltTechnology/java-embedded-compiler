@@ -22,6 +22,7 @@
                             org.osgi.framework;version="[1.8,2.0)",
                             org.slf4j;version="[1.6,3)",
                             !lombok,
+                            com.google.common.*;version="[30.0,34)",
                             *
                         </Import-Package>
                     </instructions>

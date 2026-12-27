@@ -23,6 +23,7 @@
                             org.slf4j;version="[1.6,3)",
                             !lombok,
                             org.eclipse.jdt.internal.compiler.tool,
+                            com.google.common.*;version="[30.0,34)",
                             *
                         </Import-Package>
                     </instructions>
