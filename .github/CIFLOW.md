@@ -117,7 +117,6 @@ Manually triggered with a version parameter (`auto` or explicit `major.minor.qua
 |----------|---------|
 | `bump-version.yml` | Version bumping automation |
 | `delete-old-draft-releases.yml` | Cleanup stale draft GitHub releases |
-| `build-dependabot.yml` | Separate build validation for Dependabot PRs |
 | `jira-description-to-pr.yml` | Copies JIRA ticket descriptions into PR bodies |
 
 ## Development Rules
