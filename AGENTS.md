@@ -72,16 +72,16 @@ java-embedded-compiler/
 - **OSGi Core 6.0** — `BundleContext`, `BundleWiring`, `BundleListener` for bundle-aware compilation
 - **OSGi Declarative Services 1.3** — `@Component`, `@Reference` annotations for service registration
 - **Eclipse JDT/ECJ (Platform 4.18)** — Eclipse compiler implementation
-- **Lombok 1.18.34** — `@Builder`, `@Getter`, `@Slf4j` for boilerplate reduction
+- **Lombok 1.18.48** — `@Builder`, `@Getter`, `@Slf4j` for boilerplate reduction
 - **SLF4J 2.0.16** — Logging abstraction
 
 ### Build & Quality
 - **Maven 3.9.4** with Maven wrapper (`mvnw`)
 - **Felix maven-bundle-plugin 5.1.8** — OSGi bundle packaging
 - **flatten-maven-plugin 1.3.0** — CI-friendly `${revision}` versioning
-- **JUnit 4.13.2** + **Hamcrest 2.2** + **Mockito 4.8.0** — Testing
+- **JUnit 4.13.2** + **Hamcrest 2.2** + **Mockito 5.25.0** — Testing
 - **Pax Exam 4.13.5** — OSGi container testing with Apache Karaf
-- **JaCoCo 0.8.12** — Code coverage
+- **JaCoCo 0.8.16** — Code coverage
 - **SonarQube** — Code quality analysis
 - **Logback 1.5.12** — Test logging
 
