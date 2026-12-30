@@ -81,7 +81,7 @@ public class EclipseCompilerUtilTest {
     public void setup() throws MalformedURLException, ClassNotFoundException {
 
         List<File> classPath = ImmutableList.of(
-                new File("target/test-classes", "javax.ws.rs-api-2.1.1.jar"),
+                new File("target/test-classes", "jakarta.ws.rs-api-4.0.0.jar"),
                 new File("target/test-classes", "snakeyaml-1.24.jar")
         );
         URL[] urlsForClassLoader = classPath.stream().map(f -> {
@@ -95,7 +95,7 @@ public class EclipseCompilerUtilTest {
         // need to define parent classloader which knows all dependencies of the plugin
         ClassLoader classLoader = new URLClassLoader(urlsForClassLoader, EclipseCompilerUtilTest.class.getClassLoader());
         Thread.currentThread().setContextClassLoader(classLoader);
-        classLoader.loadClass("javax.ws.rs.Path");
+        classLoader.loadClass("jakarta.ws.rs.Path");
         compilerFactory = new EclipeCompilerFactory();
     }
 
