@@ -57,7 +57,7 @@
         <sonar.java.source>${java.version}</sonar.java.source>
         <jacoco.version>0.8.16</jacoco.version>
 
-        <karaf-features-version>2.0.2.20261227_234101_a1961fe9_develop</karaf-features-version>
+        <karaf-features-version>3.0.0.20261231_215728_de61ea01_develop</karaf-features-version>
     </properties>
 
     <url>http://github.com/${project-repositoryId}</url>
