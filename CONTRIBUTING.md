@@ -8,14 +8,14 @@ This guide covers everything you need to get a working development environment, 
 
 | Tool | Version | Notes |
 |------|---------|-------|
-| **JDK** | 11+ | [Azul Zulu JDK 11](https://www.azul.com/downloads/?version=java-11-lts&package=jdk) recommended. The CI uses JDK 21 to run the build, but source/target compatibility is Java 11. |
+| **JDK** | 21 | [Azul Zulu JDK 21](https://www.azul.com/downloads/?version=java-21-lts&package=jdk) recommended, the same as in the CI. Karaf 4.5 and the JAX-RS 4 test dependency do not run on Java 11, but source/target compatibility is still Java 11. |
 | **Maven** | 3.9.4+ | A Maven wrapper (`mvnw` / `mvnw.cmd`) is included in the repository — prefer using it over a system-installed Maven. |
 
 Verify your setup:
 
 ```bash
 java -version
-# Expected: openjdk version "11.x.x" (or higher)
+# Expected: openjdk version "21.x.x"
 
 ./mvnw -version
 # Expected: Apache Maven 3.9.4+
