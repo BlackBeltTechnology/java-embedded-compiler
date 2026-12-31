@@ -125,7 +125,7 @@ The project includes a Maven wrapper. Always use `./mvnw` (or `mvnw.cmd` on Wind
 
 | File | Purpose |
 |------|---------|
-| `pom.xml` | Parent POM: version management (`${revision}` = 2.0.0), dependency management, plugin configuration |
+| `pom.xml` | Parent POM: version management (`${revision}` = 1.1.0), dependency management, plugin configuration |
 | `.mvn/jvm.config` | JVM flags for Maven: heap sizing (-Xms1024m -Xmx2048m), `--add-opens` for JDK 9+ module system |
 | `.mvn/wrapper/maven-wrapper.properties` | Maven wrapper version configuration |
 | `logback-test.xml` | Logback configuration for test execution |
@@ -148,7 +148,7 @@ The project includes a Maven wrapper. Always use `./mvnw` (or `mvnw.cmd` on Wind
 
 - **Main Branch:** `develop`
 - **Stable Releases:** `master`
-- **Versioning:** CI-friendly `${revision}` property (currently `2.0.0`). Non-release builds get a qualified version: `major.minor.qualifier.date_commitId_branchName`.
+- **Versioning:** CI-friendly `${revision}` property (currently `1.1.0`). Non-release builds get a qualified version: `major.minor.qualifier.date_commitId_branchName`.
 - **Branch naming:** `feature/JNG-xxx_summary`, `bugfix/JNG-xxx_summary`, `hotfix/JNG-xxx_summary`, `release/X.Y.Z`
 - **Every commit must reference a JIRA ticket** in the format `JNG-xxx`
 - **CI/CD:** GitHub Actions on `judong` runner with JDK 21. Builds deploy to Judong Nexus; release branches also deploy to Maven Central.
