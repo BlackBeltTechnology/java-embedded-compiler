@@ -120,7 +120,7 @@ graph LR
         SLF4J["SLF4J 2.0"]
         Lombok["Lombok 1.18"]
         EclipsePlatform["Eclipse Platform 4.18<br/>(JDT / ECJ)"]
-        Karaf["Apache Karaf 4.4"]
+        Karaf["Apache Karaf 4.5"]
         PaxExam["Pax Exam 4.13"]
     end
     subgraph Project
