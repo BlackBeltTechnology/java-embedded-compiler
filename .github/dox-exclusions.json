@@ -1,0 +1,26 @@
+[
+  {
+    "path": "java-embedded-compiler-ecj/src/test/resources/compile1/rest/northwind/services",
+    "reason": "Test data: input or expected output that tests read or compare"
+  },
+  {
+    "path": "java-embedded-compiler-ecj/src/test/resources/compile2/rest/northwind/services",
+    "reason": "Test data: input or expected output that tests read or compare"
+  },
+  {
+    "path": "java-embedded-compiler-itest/src/test/resources/compile1/rest/northwind/services",
+    "reason": "Test data: input or expected output that tests read or compare"
+  },
+  {
+    "path": "java-embedded-compiler-itest/src/test/resources/compile2/rest/northwind/services",
+    "reason": "Test data: input or expected output that tests read or compare"
+  },
+  {
+    "path": "java-embedded-compiler-jdt/src/test/resources/compile1/rest/northwind/services",
+    "reason": "Test data: input or expected output that tests read or compare"
+  },
+  {
+    "path": "java-embedded-compiler-jdt/src/test/resources/compile2/rest/northwind/services",
+    "reason": "Test data: input or expected output that tests read or compare"
+  }
+]
