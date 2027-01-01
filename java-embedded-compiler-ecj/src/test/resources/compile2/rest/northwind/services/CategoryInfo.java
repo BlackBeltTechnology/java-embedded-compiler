@@ -20,7 +20,7 @@ package rest.northwind.services;
  * #L%
  */
 
-import javax.ws.rs.Path;
+import jakarta.ws.rs.Path;
 import java.util.List;
 import java.util.Map;
 import java.util.LinkedHashMap;

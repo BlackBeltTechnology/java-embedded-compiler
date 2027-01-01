@@ -61,7 +61,7 @@ java-embedded-compiler/
 | Module | Type | Purpose |
 |--------|------|---------|
 | `java-embedded-compiler-osgi/` | OSGi Bundle | `CompilerService` interface and `CompilerServiceImpl` DS component. Dynamically discovers `CompilerFactory` services, ranks them by `SERVICE_RANKING`, and selects the appropriate compiler based on `CompilerContext.preferEclipseCompiler`. |
-| `java-embedded-compiler-itest/` | Test | Karaf 4.4.7 + Pax Exam 4.13.5 integration tests. Tests all compilation modes: file-to-directory, file-to-memory, string-to-memory, compile-as-class, and error handling — for both JDT and ECJ compilers. |
+| `java-embedded-compiler-itest/` | Test | Karaf 4.5.1 + Pax Exam 4.13.5 integration tests. Tests all compilation modes: file-to-directory, file-to-memory, string-to-memory, compile-as-class, and error handling — for both JDT and ECJ compilers. |
 | `java-embedded-compiler-reports/` | Reports | JaCoCo aggregate coverage report across all modules. |
 
 ## Technology Stack
@@ -135,7 +135,7 @@ The project includes a Maven wrapper. Always use `./mvnw` (or `mvnw.cmd` on Wind
 ## Development Environment
 
 **Required:**
-- Java 11 JDK (Azul Zulu recommended)
+- JDK 21 to build and test (Azul Zulu recommended): Karaf 4.5 and the JAX-RS 4 test dependency do not run on Java 11. The published bundles still target Java 11.
 - Maven 3.9.4+ (or use the included `mvnw` wrapper)
 
 **JVM flags** are automatically applied via `.mvn/jvm.config`:
